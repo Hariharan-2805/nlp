@@ -1,0 +1,27 @@
+# ─────────────────────────────────────────────────────────────────
+# TokenVis — Requirements
+# Python >= 3.9 recommended
+# ─────────────────────────────────────────────────────────────────
+
+# Core ML / NLP
+torch>=2.0.0
+transformers>=4.38.0
+tokenizers>=0.15.0          # fast tokenizer backend
+
+# Numerical
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0         # PCA, t-SNE, cosine_similarity
+
+# Visualization
+plotly>=5.18.0
+matplotlib>=3.7.0           # fallback / export support
+
+# Streamlit UI
+streamlit>=1.32.0
+
+# Optional: save plots as PNG/SVG
+kaleido>=0.2.1
+
+# HuggingFace hub (for downloading models)
+huggingface-hub>=0.21.0
